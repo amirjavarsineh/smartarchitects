@@ -1120,3 +1120,44 @@
 
   render();
 })();
+
+
+
+/* ============================================
+   Breadcrumb JSON-LD — auto-injected on blog articles
+   ============================================ */
+(function initBlogBreadcrumb() {
+  'use strict';
+
+  /* فقط در مقالات بلاگ (نه blog/index.html) */
+  if (!/\/blog\/[^\/]+\.html$/.test(location.pathname)) return;
+  if (/\/blog\/index\.html$/.test(location.pathname)) return;
+
+  /* عنوان صفحه را از <title> استخراج کن (قبل از "|") */
+  var title = (document.title || '').split('|')[0].trim();
+  if (!title) return;
+
+  /* اگر از قبل BreadcrumbList موجود است، دوباره تزریق نکن */
+  var existing = document.querySelectorAll('script[type="application/ld+json"]');
+  for (var i = 0; i < existing.length; i++) {
+    if ((existing[i].textContent || '').indexOf('BreadcrumbList') !== -1) return;
+  }
+
+  var base = location.origin;
+  var path = location.pathname;
+
+  var data = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "خانه", "item": base + "/" },
+      { "@type": "ListItem", "position": 2, "name": "مقالات", "item": base + "/blog/" },
+      { "@type": "ListItem", "position": 3, "name": title, "item": base + path }
+    ]
+  };
+
+  var s = document.createElement('script');
+  s.type = 'application/ld+json';
+  s.textContent = JSON.stringify(data);
+  document.head.appendChild(s);
+})();

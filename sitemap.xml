@@ -108,4 +108,20 @@
     <loc>https://smartarchitects.ir/pages/bms-calculator.html</loc>
     <priority>0.8</priority>
   </url>
+    <url>
+    <loc>https://smartarchitects.ir/pages/bms-hotel.html</loc>
+    <priority>0.8</priority>
+  </url>
+    <url>
+    <loc>https://smartarchitects.ir/pages/bms-hospital.html</loc>
+    <priority>0.8</priority>
+  </url>
+    <url>
+    <loc>https://smartarchitects.ir/pages/bms-office-tower.html</loc>
+    <priority>0.8</priority>
+  </url>
+    <url>
+    <loc>https://smartarchitects.ir/pages/bms-factory.html</loc>
+    <priority>0.8</priority>
+  </url>
 </urlset>
