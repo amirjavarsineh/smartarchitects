@@ -1,0 +1,177 @@
+<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>نرم‌افزار بیمارستان | HIS، پرونده الکترونیک و نوبت‌دهی | معماران هوشمند فردا</title>
+<meta name="description" content="توسعه نرم‌افزار سفارشی برای بیمارستان‌ها: HIS، پرونده الکترونیک، نوبت‌دهی آنلاین، سامانه آزمایشگاه، داروخانه، انبار پزشکی و داشبورد مدیریتی — با امنیت داده بیمار و یکپارچه‌سازی با سامانه‌های موجود.">
+<link rel="canonical" href="https://smartarchitects.ir/pages/software-hospital.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="نرم‌افزار بیمارستان | معماران هوشمند فردا">
+<meta property="og:description" content="نرم‌افزار سفارشی برای بیمارستان: HIS، پرونده الکترونیک، نوبت‌دهی، آزمایشگاه و داروخانه.">
+<meta property="og:url" content="https://smartarchitects.ir/pages/software-hospital.html">
+<meta property="og:image" content="https://smartarchitects.ir/assets/img/og-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script>(function(){try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t}catch(e){}})()</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700;800;900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700;800;900&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="icon" type="image/png" sizes="96x96" href="../assets/img/favicon-96x96.png">
+<link rel="shortcut icon" href="../assets/img/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/img/apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "نرم‌افزار بیمارستان",
+      "serviceType": "توسعه نرم‌افزار سفارشی برای بیمارستان و مراکز درمانی",
+      "provider": { "@type": "Organization", "name": "معماران هوشمند فردا", "url": "https://smartarchitects.ir/" },
+      "areaServed": { "@type": "Country", "name": "Iran" },
+      "description": "توسعه نرم‌افزار سفارشی برای بیمارستان‌ها: HIS، پرونده الکترونیک، نوبت‌دهی آنلاین، سامانه آزمایشگاه، داروخانه، انبار پزشکی و داشبورد مدیریتی."
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type":"ListItem","position":1,"name":"خانه","item":"https://smartarchitects.ir/"},
+        {"@type":"ListItem","position":2,"name":"توسعه نرم‌افزار","item":"https://smartarchitects.ir/pages/software.html"},
+        {"@type":"ListItem","position":3,"name":"نرم‌افزار بیمارستان","item":"https://smartarchitects.ir/pages/software-hospital.html"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type":"Question","name":"آیا نرم‌افزار بیمارستان با HIS فعلی ما یکپارچه می‌شود؟","acceptedAnswer":{"@type":"Answer","text":"در بسیاری از موارد بله، به شرط وجود API یا دسترسی به پایگاه داده‌ی HIS. اگر HIS فعلی امکان اتصال نداشته باشد، گزینه‌های جایگزین (تبادل فایل، لایه‌ی میانی، یا جایگزینی تدریجی) بررسی می‌شود. این موضوع در مرحله‌ی تحلیل نیازمندی‌ها مشخص می‌گردد."}},
+        {"@type":"Question","name":"داده‌های فعلی بیمار چطور منتقل می‌شود؟","acceptedAnswer":{"@type":"Answer","text":"ابتدا کیفیت و ساختار داده‌های فعلی بررسی می‌شود. سپس مهاجرت آزمایشی روی یک نمونه انجام و اعتبارسنجی می‌شود. برنامه‌ی بازگشت (Rollback) در صورت بروز خطا تعریف می‌گردد و در نهایت مهاجرت نهایی با کمترین اختلال انجام می‌شود."}},
+        {"@type":"Question","name":"محرمانگی داده‌ی بیمار چطور تأمین می‌شود؟","acceptedAnswer":{"@type":"Answer","text":"با کنترل دسترسی مبتنی بر نقش (RBAC)، احراز هویت چندمرحله‌ای برای سامانه‌های حساس، رمزنگاری در انتقال (HTTPS) و در ذخیره‌سازی برای داده‌های حساس، ثبت رویدادها (Audit Log) برای دسترسی‌ها، و پشتیبان‌گیری منظم. اصل حداقل دسترسی در طراحی رعایت می‌شود."}},
+        {"@type":"Question","name":"نرم‌افزار بیمارستان چقدر طول می‌کشد؟","acceptedAnswer":{"@type":"Answer","text":"بسته به دامنه‌ی پروژه دارد. نسخه‌ی اولیه‌ی یک ماژول (مثلاً نوبت‌دهی یا پرونده‌ی الکترونیک پایه) معمولاً ۶ تا ۱۲ هفته زمان می‌برد. پروژه‌ی کامل HIS چند ماژول دارد و به‌صورت مرحله‌ای توسعه می‌یابد."}},
+        {"@type":"Question","name":"آیا نرم‌افزار بیمارستان با PACS و تجهیزات پزشکی یکپارچه می‌شود؟","acceptedAnswer":{"@type":"Answer","text":"در صورت وجود رابط یا استاندارد (HL7، DICOM)، بله. اتصال به PACS و تجهیزات پزشکی نیازمند هماهنگی با تأمین‌کننده‌ی آن‌ها و بررسی استانداردهای موجود است."}},
+        {"@type":"Question","name":"آیا می‌توان نرم‌افزار را روی سرور خود بیمارستان نصب کرد؟","acceptedAnswer":{"@type":"Answer","text":"بله. نرم‌افزار می‌تواند روی سرور داخلی بیمارستان (On-Premise) یا روی سرور ابری مستقر شود. انتخاب به سیاست‌های بیمارستان، حجم داده و الزامات محرمانگی بستگی دارد."}},
+        {"@type":"Question","name":"گزارش‌های قانونی و آماری چطور تولید می‌شوند؟","acceptedAnswer":{"@type":"Answer","text":"بسته به الزامات بیمارستان، گزارش‌های دوره‌ای برای مدیریت و مراجع قانونی (در صورت نیاز) طراحی می‌شود. داشبورد مدیریتی با نمودارهای آماری امکان تصمیم‌گیری سریع را فراهم می‌کند."}},
+        {"@type":"Question","name":"برای شروع پروژه چه اطلاعاتی لازم است؟","acceptedAnswer":{"@type":"Answer","text":"فهرست سامانه‌های فعلی (HIS، PACS، آزمایشگاه، داروخانه)، ساختار داده‌ها، نقش‌های کاربری و دسترسی‌ها، فرایندهای فعلی بیمارستان، نیازهای قانونی و اولویت‌های مدیریت."}}
+      ]
+    }
+  ]
+}
+</script>
+</head><body>
+
+<a class="skip" href="#main-content">رفتن به محتوای اصلی</a>
+
+<header class="solid"><div class="container nav">
+<a class="logo" href="../index.html" aria-label="معماران هوشمند فردا - صفحه اصلی"><img class="logo-img" src="../assets/img/logo.png" alt="" width="56" height="56"><span>معماران هوشمند فردا</span></a>
+<ul class="menu" id="menu"><li><a href="../index.html">خانه</a></li><li><a href="network.html">شبکه و زیرساخت</a></li><li><a href="software.html" aria-current="page">توسعه نرم‌افزار</a></li><li><a href="bms.html">مدیریت هوشمند ساختمان (BMS)</a></li><li><a href="smart-home.html">خانه هوشمند</a></li><li><a href="../blog/index.html">مقالات</a></li></ul>
+<div class="nav-tools"><button class="tool-btn theme-toggle" type="button" aria-label="تغییر تم" aria-pressed="false"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 1111 3a7 7 0 0010 10z"/></svg></button>
+<a href="../index.html?service=software#contact" class="btn btn-primary nav-cta">مشاوره رایگان</a><button class="burger" id="burger" type="button" aria-label="باز کردن منو" aria-controls="menu" aria-expanded="false">☰</button></div>
+</div></header>
+
+<main id="main-content">
+
+<section class="page-hero"><canvas class="net-map" aria-hidden="true"></canvas><div class="container" style="position:relative">
+<ol class="crumbs"><li><a href="../index.html">خانه</a></li><li><a href="software.html">توسعه نرم‌افزار</a></li><li>نرم‌افزار بیمارستان</li></ol>
+<h1>نرم‌افزار سفارشی برای <span>بیمارستان‌ها</span></h1>
+<p>HIS، پرونده الکترونیک، نوبت‌دهی، آزمایشگاه، داروخانه و داشبورد مدیریتی — یکپارچه، امن و متناسب با فرایندهای واقعی بیمارستان.</p>
+<div class="hero-actions">
+<a class="btn btn-primary" href="../index.html?service=software#contact">درخواست مشاوره</a>
+<a class="btn btn-ghost" href="software.html">خدمات نرم‌افزار</a>
+<a class="btn btn-ghost" href="#faq">سوالات متداول</a>
+</div>
+</div></section>
+
+<section><div class="container content-grid"><article class="reveal">
+<h2>چالش‌های نرم‌افزاری بیمارستان</h2>
+<p>بیمارستان یک سازمان پیچیده است: چند بخش، ده‌ها نقش کاربری، داده‌های حساس و فرایندهایی که نمی‌توانند متوقف شوند. نرم‌افزار بیمارستان باید این پیچیدگی را ساده و قابل مدیریت کند.</p>
+
+<div class="feature-grid">
+<div class="feature"><b>پرونده‌ی کاغذی</b><span>پرونده‌های کاغذی ناپیدا، گم‌شدنی و دشوار در پیگیری — پرونده‌ی الکترونیک ضروری است</span></div>
+<div class="feature"><b>ناهماهنگی بین بخش‌ها</b><span>پذیرش، آزمایشگاه، داروخانه، تصویربرداری — داده‌ها باید بین بخش‌ها جاری باشد</span></div>
+<div class="feature"><b>نوبت‌دهی دستی</b><span>نوبت‌دهی تلفنی، ازدحام در پذیرش، و دشواری در مدیریت زمان پزشکان</span></div>
+<div class="feature"><b>گزارش‌گیری سخت</b><span>گزارش‌های مدیریتی و قانونی نیازمند جمع‌آوری دستی داده از چند سامانه است</span></div>
+</div>
+
+<h2>نرم‌افزارهایی که می‌سازیم</h2>
+<div class="feature-grid">
+<div class="feature"><b>HIS (سامانه اطلاعات بیمارستان)</b><span>هسته‌ی یکپارچه‌ی مدیریت بیمارستان: پذیرش، پرونده، بخش‌ها، صورتحساب</span></div>
+<div class="feature"><b>پرونده الکترونیک (EHR)</b><span>ثبت و پیگیری تاریخچه‌ی درمان هر بیمار — قابل جستجو و امن</span></div>
+<div class="feature"><b>نوبت‌دهی آنلاین</b><span>وب و موبایل — برای بیماران و پذیرش، با تقویم پزشکان</span></div>
+<div class="feature"><b>سامانه آزمایشگاه</b><span>ثبت درخواست، پاسخ آزمایش، تأیید پزشک، اطلاع‌رسانی به بیمار</span></div>
+<div class="feature"><b>سامانه داروخانه و انبار</b><span>مدیریت موجودی، تاریخ انقضا، مصرف و سفارش مجدد</span></div>
+<div class="feature"><b>داشبورد مدیریتی</b><span>گزارش‌های آماری و مالی، شاخص‌های عملکردی، نمودارهای لحظه‌ای</span></div>
+</div>
+
+<h2>نکات ویژه‌ی طراحی در بیمارستان</h2>
+<ul class="checklist">
+<li>کنترل دسترسی مبتنی بر نقش (RBAC) — هر کاربر فقط به آنچه نیاز دارد دسترسی دارد</li>
+<li>احراز هویت چندمرحله‌ای برای سامانه‌های حساس (پرونده، داروخانه)</li>
+<li>رمزنگاری در انتقال (HTTPS) و در ذخیره‌سازی داده‌های حساس</li>
+<li>ثبت رویدادها (Audit Log) — چه کسی، چه زمانی، به چه داده‌ای دسترسی داشت</li>
+<li>یکپارچه‌سازی با HIS، PACS و تجهیزات پزشکی از طریق API یا استانداردهای HL7/DICOM</li>
+<li>پشتیبان‌گیری منظم و امکان بازیابی سریع</li>
+<li>امکان استقرار روی سرور داخلی بیمارستان (On-Premise) یا ابر</li>
+<li>گزارش‌های قانونی و آماری برای مدیریت و مراجع نظارتی</li>
+</ul>
+
+<h2>مزایای نرم‌افزار سفارشی برای بیمارستان</h2>
+<ul class="checklist">
+<li>کاهش زمان پذیرش و نوبت‌دهی</li>
+<li>دسترسی سریع به پرونده‌ی بیمار از هر بخش</li>
+<li>کاهش خطاهای دستی در ثبت و انتقال داده</li>
+<li>افزایش امنیت داده‌های بیمار با کنترل دسترسی دقیق</li>
+<li>گزارش‌گیری سریع برای تصمیم‌گیری مدیریتی</li>
+<li>یکپارچگی بین بخش‌ها — به‌جای جزیره‌های اطلاعاتی</li>
+<li>مالکیت کامل کد و داده با بیمارستان</li>
+</ul>
+
+<h2>رویکرد اجرا</h2>
+<p>پروژه‌ی نرم‌افزار بیمارستان معمولاً مرحله‌ای است تا کمترین اختلال در کار درمان ایجاد شود:</p>
+<ol>
+<li><strong>تحلیل نیازمندی‌ها:</strong> شناخت فرایندهای فعلی، نقش‌ها و نیازهای هر بخش</li>
+<li><strong>طراحی معماری:</strong> تعریف ساختار داده، یکپارچگی با سامانه‌های موجود، لایه‌ی امنیت</li>
+<li><strong>توسعه‌ی مرحله‌ای:</strong> هر ۲ تا ۳ هفته نسخه‌ای قابل استفاده — شروع از یک ماژول (مثلاً نوبت‌دهی)</li>
+<li><strong>مهاجرت داده:</strong> انتقال تدریجی داده‌های فعلی با اعتبارسنجی</li>
+<li><strong>استقرار و آموزش:</strong> نصب روی سرور بیمارستان، آموزش کاربران، پشتیبان‌گیری</li>
+<li><strong>پشتیبانی و توسعه:</strong> رفع اشکال، افزودن ماژول‌های جدید، به‌روزرسانی امنیتی</li>
+</ol>
+
+<div class="callout">
+<strong>نکته‌ی مهم:</strong> در بیمارستان، امنیت داده‌ی بیمار بر هر چیز دیگری مقدم است. هرگونه یکپارچه‌سازی یا افزودن ماژول جدید، باید با حفظ کنترل دسترسی، ثبت رویداد و رمزنگاری باشد. این اصول در مرحله‌ی طراحی معماری، نه در انتهای پروژه، لحاظ می‌شوند.
+</div>
+
+<p>برای مطالعه‌ی بیشتر درباره‌ی مفاهیم پایه، <a href="software.html">صفحه‌ی توسعه نرم‌افزار</a> را ببینید. اگر پروژه‌ی کلینیک یا مطب هم در دست دارید، <a href="software-clinic.html">نرم‌افزار کلینیک</a> را مطالعه کنید. اگر زیرساخت شبکه هم بخشی از پروژه است، <a href="network-hospital.html">شبکه برای بیمارستان</a> را ببینید.</p>
+</article></div></section>
+
+<section class="knowledge-section"><div class="container"><div class="section-head reveal"><span class="eyebrow">راهنمای مرتبط</span><h2>مقالات و نکته‌های کاربردی</h2><p>راهنماهای کوتاه برای تصمیم‌گیری آگاهانه‌تر در پروژه‌ی نرم‌افزار بیمارستان.</p></div><div class="knowledge-grid">
+<article class="knowledge-card reveal"><span class="knowledge-tag">راهنمای انتخاب</span><h3><a href="../blog/software-ready-vs-custom.html" style="color:inherit">نرم‌افزار آماده یا سفارشی؟</a></h3><p>مقایسه‌ی هزینه، زمان، انعطاف و مالکیت؛ راهنمای انتخاب بر اساس نیاز واقعی کسب‌وکار.</p><a class="card-link" href="../blog/software-ready-vs-custom.html">ادامه‌ی مطلب ←</a></article>
+<article class="knowledge-card reveal"><span class="knowledge-tag">امنیت کاربردی</span><h3><a href="../blog/software-security.html" style="color:inherit">امنیت را از روز اول وارد پروژه کنید</a></h3><p>حداقل دسترسی، نگهداری امن کلیدها، به‌روزرسانی وابستگی‌ها، پشتیبان‌گیری.</p><a class="card-link" href="../blog/software-security.html">ادامه‌ی مطلب ←</a></article>
+<article class="knowledge-card reveal"><span class="knowledge-tag">معماری نرم‌افزار</span><h3><a href="../blog/software-api.html" style="color:inherit">API و یکپارچه‌سازی سیستم‌ها</a></h3><p>مالک داده، مجوزها، محدودیت نرخ، شیوه ثبت خطا و نسخه‌بندی API.</p><a class="card-link" href="../blog/software-api.html">ادامه‌ی مطلب ←</a></article>
+</div></div></section>
+
+<section id="faq"><div class="container"><h2 class="reveal">سوالات متداول</h2><div class="faq reveal">
+<details><summary>آیا نرم‌افزار بیمارستان با HIS فعلی ما یکپارچه می‌شود؟</summary><p>در بسیاری از موارد بله، به شرط وجود API یا دسترسی به پایگاه داده‌ی HIS. اگر HIS فعلی امکان اتصال نداشته باشد، گزینه‌های جایگزین (تبادل فایل، لایه‌ی میانی، یا جایگزینی تدریجی) بررسی می‌شود. این موضوع در مرحله‌ی تحلیل نیازمندی‌ها مشخص می‌گردد.</p></details>
+<details><summary>داده‌های فعلی بیمار چطور منتقل می‌شود؟</summary><p>ابتدا کیفیت و ساختار داده‌های فعلی بررسی می‌شود. سپس مهاجرت آزمایشی روی یک نمونه انجام و اعتبارسنجی می‌شود. برنامه‌ی بازگشت (Rollback) در صورت بروز خطا تعریف می‌گردد و در نهایت مهاجرت نهایی با کمترین اختلال انجام می‌شود.</p></details>
+<details><summary>محرمانگی داده‌ی بیمار چطور تأمین می‌شود؟</summary><p>با کنترل دسترسی مبتنی بر نقش (RBAC)، احراز هویت چندمرحله‌ای برای سامانه‌های حساس، رمزنگاری در انتقال (HTTPS) و در ذخیره‌سازی برای داده‌های حساس، ثبت رویدادها (Audit Log) برای دسترسی‌ها، و پشتیبان‌گیری منظم. اصل حداقل دسترسی در طراحی رعایت می‌شود.</p></details>
+<details><summary>نرم‌افزار بیمارستان چقدر طول می‌کشد؟</summary><p>بسته به دامنه‌ی پروژه دارد. نسخه‌ی اولیه‌ی یک ماژول (مثلاً نوبت‌دهی یا پرونده‌ی الکترونیک پایه) معمولاً ۶ تا ۱۲ هفته زمان می‌برد. پروژه‌ی کامل HIS چند ماژول دارد و به‌صورت مرحله‌ای توسعه می‌یابد.</p></details>
+<details><summary>آیا نرم‌افزار بیمارستان با PACS و تجهیزات پزشکی یکپارچه می‌شود؟</summary><p>در صورت وجود رابط یا استاندارد (HL7، DICOM)، بله. اتصال به PACS و تجهیزات پزشکی نیازمند هماهنگی با تأمین‌کننده‌ی آن‌ها و بررسی استانداردهای موجود است.</p></details>
+<details><summary>آیا می‌توان نرم‌افزار را روی سرور خود بیمارستان نصب کرد؟</summary><p>بله. نرم‌افزار می‌تواند روی سرور داخلی بیمارستان (On-Premise) یا روی سرور ابری مستقر شود. انتخاب به سیاست‌های بیمارستان، حجم داده و الزامات محرمانگی بستگی دارد.</p></details>
+<details><summary>گزارش‌های قانونی و آماری چطور تولید می‌شوند؟</summary><p>بسته به الزامات بیمارستان، گزارش‌های دوره‌ای برای مدیریت و مراجع قانونی (در صورت نیاز) طراحی می‌شود. داشبورد مدیریتی با نمودارهای آماری امکان تصمیم‌گیری سریع را فراهم می‌کند.</p></details>
+<details><summary>برای شروع پروژه چه اطلاعاتی لازم است؟</summary><p>فهرست سامانه‌های فعلی (HIS، PACS، آزمایشگاه، داروخانه)، ساختار داده‌ها، نقش‌های کاربری و دسترسی‌ها، فرایندهای فعلی بیمارستان، نیازهای قانونی و اولویت‌های مدیریت.</p></details>
+</div>
+<div class="cta-band reveal" style="margin-top:50px"><div><h2>پروژه‌ی نرم‌افزار بیمارستان در ذهن دارید؟</h2><p>کارشناسان ما رایگان نیاز پروژه شما را بررسی می‌کنند.</p></div><a class="btn" href="../index.html?service=software#contact">مشاوره رایگان</a></div></div></section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot">
+      <div class="foot-brand"><a class="footer-brand" href="../index.html"><img src="../assets/img/logo.png" alt="" class="foot-logo" width="64" height="64"><strong>معماران هوشمند فردا</strong></a><p>راه‌حل‌های یکپارچه فناوری اطلاعات، شبکه، نرم‌افزار و سیستم‌های هوشمند ساختمان؛ از طراحی تا اجرا و پشتیبانی.</p></div>
+      <div><h4>خدمات</h4><ul><li><a href="network.html">شبکه و زیرساخت</a></li><li><a href="software.html">توسعه نرم‌افزار</a></li><li><a href="bms.html">مدیریت هوشمند ساختمان</a></li><li><a href="smart-home.html">خانه هوشمند</a></li></ul></div>
+      <div><h4>دسترسی سریع</h4><ul><li><a href="../about.html">درباره ما</a></li><li><a href="../index.html#process">روند همکاری</a></li><li><a href="../index.html#services">خدمات</a></li><li><a href="../index.html#contact">تماس و مشاوره</a></li></ul></div>
+      <div><h4>شروع همکاری</h4><p>برای بررسی نیازها و انتخاب راهکار مناسب، درخواست مشاوره ارسال کنید.</p><a class="btn btn-primary footer-cta" href="../index.html#contact">درخواست مشاوره</a></div>
+    </div>
+    <div class="copy">© <span id="yr"></span> معماران هوشمند فردا. تمامی حقوق محفوظ است. — <a href="../privacy.html" style="color:#94a3b8">حریم خصوصی</a></div>
+  </div>
+</footer>
+
+<button class="to-top" aria-label="بازگشت به بالا">↑</button>
+<script src="../assets/js/main.js" defer></script>
+</body></html>

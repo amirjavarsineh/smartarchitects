@@ -765,3 +765,18 @@ body.menu-open{overflow:hidden}
   .calc-result{padding:22px}
   .calc-result .big{font-size:1.9rem}
 }
+
+
+/* ============================================
+   FAQ links — visible like prose links
+   ============================================ */
+.faq a{
+  color:var(--teal-d);
+  text-decoration:underline;
+  text-underline-offset:4px;
+  font-weight:600;
+  transition:color .2s;
+}
+.faq a:hover{color:var(--teal)}
+[data-theme="dark"] .faq a{color:var(--teal)}
+[data-theme="dark"] .faq a:hover{color:var(--teal-d)}
