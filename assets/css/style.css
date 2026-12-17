@@ -1,7 +1,7 @@
 /* معماران هوشمند فردا — استایل مشترک همه صفحات */
 
 :root{
-  --navy:#0b1f3a; --navy-2:#132d52; --teal:#14b8a6; --teal-d:#0d9488;
+  --navy:#0b1f3a; --navy-2:#132d52; --teal:#14b8a6; --teal-d:#0f766e;
   --gold:#f5b942; --bg:#f7f9fc; --bg-2:#ffffff; --card:#ffffff; --text:#1e293b; --muted:#64748b;
   --heading:#0b1f3a; --line:#e2e8f0; --radius:20px; --shadow:0 10px 30px -12px rgba(11,31,58,.25);
   --input:#f7f9fc; --input-focus:#ffffff; --footer:#06142a;
