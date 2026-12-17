@@ -990,3 +990,133 @@
   input.addEventListener('input', filter);
   filter();
 })();
+
+
+
+/* ============================================
+   BMS Calculator
+   ============================================ */
+(function initBmsCalc() {
+  'use strict';
+
+  var form = document.getElementById('calcForm');
+  if (!form) return;
+
+  var typeEl   = document.getElementById('calcType');
+  var areaEl   = document.getElementById('calcArea');
+  var floorsEl = document.getElementById('calcFloors');
+  var levelRadios = form.querySelectorAll('input[name="level"]');
+  var sysChecks   = form.querySelectorAll('input[name="sys"]');
+
+  var outPoints  = document.getElementById('outPoints');
+  var outLevel   = document.getElementById('outLevel');
+  var outTime    = document.getElementById('outTime');
+  var outSystems = document.getElementById('outSystems');
+
+  /* پایه‌ی چگالی نقاط به ازای هر متر مربع (برای ساختمان ۱۰۰۰ متری) */
+  var BASE = {
+    office: 0.30,
+    commercial: 0.45,
+    hotel: 0.55,
+    hospital: 0.70,
+    residential: 0.25,
+    factory: 0.35
+  };
+
+  var LEVEL_MULT = { basic: 0.8, standard: 1.0, advanced: 1.4 };
+  var LEVEL_NAME = { basic: 'پایه', standard: 'متوسط', advanced: 'پیشرفته' };
+
+  var SYS = {
+    hvac: { mult: 1.00, name: 'HVAC' },
+    lighting: { mult: 0.15, name: 'روشنایی' },
+    energy: { mult: 0.10, name: 'پایش انرژی' },
+    access: { mult: 0.10, name: 'کنترل تردد' },
+    fire: { mult: 0.15, name: 'اعلام حریق' },
+    cctv: { mult: 0.08, name: 'دوربین' },
+    elevator: { mult: 0.07, name: 'آسانسور' },
+    water: { mult: 0.10, name: 'پمپ و آب' }
+  };
+
+  var faDigits = '۰۱۲۳۴۵۶۷۸۹';
+  function toFa(n) {
+    return String(Math.round(n)).replace(/\d/g, function (d) { return faDigits[d]; });
+  }
+
+  function compute() {
+    var type   = typeEl.value;
+    var area   = Math.max(100, +areaEl.value || 0);
+    var floors = Math.max(1, +floorsEl.value || 1);
+    var level  = form.querySelector('input[name="level"]:checked').value;
+
+    var density = BASE[type] || 0.30;
+
+    /* تصحیح مقیاس: هرچه متراژ بیشتر، چگالی کمتر (اقتصاد مقیاس) */
+    var scale = Math.max(0.5, 1 - Math.log10(area / 1000) * 0.25);
+    density *= scale;
+
+    /* جمع ضریب سرویس‌های انتخابی */
+    var sysMult = 0;
+    var selected = [];
+    sysChecks.forEach(function (c) {
+      if (c.checked) {
+        sysMult += SYS[c.value].mult;
+        selected.push(SYS[c.value].name);
+      }
+    });
+    if (sysMult === 0) sysMult = 1;
+
+    /* ضریب تعداد طبقات (رایزر و توزیع عمودی) */
+    var floorFactor = 1 + Math.min(0.3, (floors - 1) * 0.03);
+
+    var basePoints = area * density;
+    var pointsLow  = basePoints * sysMult * LEVEL_MULT[level] * floorFactor * 0.85;
+    var pointsHigh = basePoints * sysMult * LEVEL_MULT[level] * floorFactor * 1.35;
+
+    /* گرد کردن به مضرب ۱۰ */
+    pointsLow  = Math.max(20, Math.round(pointsLow / 10) * 10);
+    pointsHigh = Math.max(40, Math.round(pointsHigh / 10) * 10);
+
+    /* زمان تقریبی اجرا */
+    var mid = (pointsLow + pointsHigh) / 2;
+    var weeks;
+    if (mid < 100)       weeks = [2, 4];
+    else if (mid < 300)  weeks = [4, 8];
+    else if (mid < 800)  weeks = [8, 14];
+    else if (mid < 1500) weeks = [14, 22];
+    else                 weeks = [20, 32];
+
+    return {
+      pointsLow: pointsLow,
+      pointsHigh: pointsHigh,
+      levelName: LEVEL_NAME[level],
+      weeks: weeks,
+      selected: selected
+    };
+  }
+
+  function render() {
+    var r = compute();
+
+    outPoints.innerHTML = toFa(r.pointsLow) + ' تا ' + toFa(r.pointsHigh) + ' <span>نقطه</span>';
+    outLevel.textContent = r.levelName;
+    outTime.textContent = toFa(r.weeks[0]) + ' تا ' + toFa(r.weeks[1]) + ' هفته';
+    outSystems.textContent = r.selected.length ? r.selected.join('، ') : '— سرویسی انتخاب نشده';
+  }
+
+  /* رویدادها */
+  [typeEl, areaEl, floorsEl].forEach(function (el) {
+    el.addEventListener('input', render);
+    el.addEventListener('change', render);
+  });
+  levelRadios.forEach(function (r) { r.addEventListener('change', render); });
+  sysChecks.forEach(function (c) {
+    c.addEventListener('change', function () {
+      c.closest('.calc-check').classList.toggle('checked', c.checked);
+      render();
+    });
+    /* حالت اولیه */
+    c.closest('.calc-check').classList.toggle('checked', c.checked);
+  });
+
+  render();
+})();

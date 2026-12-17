@@ -104,4 +104,8 @@
     <loc>https://smartarchitects.ir/blog/software-security.html</loc>
     <priority>0.7</priority>
   </url>
+    <url>
+    <loc>https://smartarchitects.ir/pages/bms-calculator.html</loc>
+    <priority>0.8</priority>
+  </url>
 </urlset>
