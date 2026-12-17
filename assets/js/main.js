@@ -770,3 +770,223 @@
   }
   pushPower();
 })();
+
+
+
+/* ============================================
+   Related posts — auto-injected on blog articles
+   ============================================ */
+(function initRelatedPosts() {
+  'use strict';
+
+  /* فقط روی مقالات بلاگ (نه روی blog/index.html) */
+  if (!/\/blog\/[^\/]+\.html$/.test(location.pathname)) return;
+  if (/\/blog\/index\.html$/.test(location.pathname)) return;
+
+  var slug = location.pathname.split('/').pop().replace(/\.html$/, '');
+
+  /* ---- پایگاه داده‌ی مقالات ----
+     برای افزودن مقاله‌ی جدید: یک ردیف اینجا + یک ردیف در REL پایین */
+  var DB = {
+    'bms-cost': {
+      title: 'هزینه BMS برای ساختمان چقدر است؟',
+      desc: 'عوامل مؤثر بر قیمت، بازه‌های تخمینی و نکات کاهش هزینه.',
+      tag: 'هزینه و بودجه'
+    },
+    'bms-energy': {
+      title: 'برای کاهش مصرف انرژی از کجا شروع کنیم؟',
+      desc: 'راهنمای عملی بهینه‌سازی مصرف انرژی با حفظ آسایش.',
+      tag: 'بهینه‌سازی انرژی'
+    },
+    'bms-monitoring': {
+      title: 'BMS چه داده‌هایی را پایش می‌کند؟',
+      desc: 'تأسیسات، انرژی، روشنایی، هشدارها و گزارش‌های دوره‌ای.',
+      tag: 'پایش ساختمان'
+    },
+    'bms-protocols': {
+      title: 'پروتکل‌های BACnet و Modbus چه تفاوتی دارند؟',
+      desc: 'مقایسه‌ی دو پروتکل رایج اتوماسیون ساختمان.',
+      tag: 'یکپارچه‌سازی'
+    },
+    'it-consulting-signs': {
+      title: '۵ نشانه‌ی نیاز کسب‌وکار به مشاور IT',
+      desc: 'چه زمانی باید از متخصص فناوری کمک بگیرید؟',
+      tag: 'مشاوره فناوری'
+    },
+    'network-cable': {
+      title: 'چطور بین Cat6 و Cat6A انتخاب کنیم؟',
+      desc: 'مقایسه‌ی سرعت، فاصله، نویز و هزینه.',
+      tag: 'انتخاب کابل'
+    },
+    'network-cabling-cost': {
+      title: 'هزینه کابل‌کشی شبکه چقدر است؟',
+      desc: 'عوامل مؤثر بر قیمت و نکات کاهش هزینه.',
+      tag: 'هزینه و بودجه'
+    },
+    'network-checklist': {
+      title: 'چک‌لیست تحویل شبکه استاندارد',
+      desc: 'مدارک و مستنداتی که باید پیش از تحویل دریافت کنید.',
+      tag: 'چک‌لیست اجرایی'
+    },
+    'network-router-switch-firewall': {
+      title: 'تفاوت روتر، سوییچ و فایروال چیست؟',
+      desc: 'وظیفه‌ی هر کدام و انتخاب درست در شبکه‌ی سازمانی.',
+      tag: 'مفاهیم پایه'
+    },
+    'network-slow': {
+      title: 'چرا شبکه سازمانی کند است؟ ۹ دلیل رایج',
+      desc: 'پهنای باند، تداخل Wi-Fi، تجهیزات قدیمی و راه‌حل هر مشکل.',
+      tag: 'عیب‌یابی شبکه'
+    },
+    'smart-home-cost': {
+      title: 'هزینه خانه هوشمند چقدر است؟',
+      desc: 'عوامل مؤثر بر قیمت و نکات کاهش هزینه.',
+      tag: 'هزینه و بودجه'
+    },
+    'smart-home-privacy': {
+      title: 'حریم خصوصی در خانه هوشمند',
+      desc: 'مدیریت دسترسی، جداسازی IoT و به‌روزرسانی‌ها.',
+      tag: 'امنیت و حریم خصوصی'
+    },
+    'smart-home-scenarios': {
+      title: 'سناریوهای هوشمند واقعاً کاربردی',
+      desc: 'خروج، خواب، حضور و کنترل دما بر اساس عادت‌ها.',
+      tag: 'سناریوهای روزمره'
+    },
+    'smart-home-wired': {
+      title: 'خانه هوشمند سیمی یا بی‌سیم؟',
+      desc: 'مقایسه‌ی پایداری، انعطاف و هزینه.',
+      tag: 'راهنمای انتخاب'
+    },
+    'software-api': {
+      title: 'API و یکپارچه‌سازی سیستم‌ها',
+      desc: 'مالک داده، مجوزها، نسخه‌بندی و مدیریت خطا.',
+      tag: 'معماری نرم‌افزار'
+    },
+    'software-erp-vs-crm': {
+      title: 'تفاوت ERP و CRM چیست؟',
+      desc: 'کدام برای کسب‌وکار شما مناسب است؟',
+      tag: 'سامانه‌های سازمانی'
+    },
+    'software-mvp': {
+      title: 'از ایده تا نسخه اولیه نرم‌افزار',
+      desc: 'اولویت‌بندی، تعریف MVP و کاهش ریسک پروژه.',
+      tag: 'مدیریت محصول'
+    },
+    'software-ready-vs-custom': {
+      title: 'نرم‌افزار آماده یا سفارشی؟',
+      desc: 'مقایسه‌ی هزینه، زمان، انعطاف و مالکیت.',
+      tag: 'راهنمای انتخاب'
+    },
+    'software-security': {
+      title: 'امنیت را از روز اول وارد پروژه کنید',
+      desc: 'حداقل دسترسی، مدیریت کلیدها، پشتیبان‌گیری.',
+      tag: 'امنیت کاربردی'
+    }
+  };
+
+  /* ---- نقشه‌ی ارتباط ----
+     هر مقاله به ۳ مقاله‌ی مرتبط لینک می‌دهد. مقالات هم‌دسته اولویت دارند. */
+  var REL = {
+    'bms-cost':                    ['bms-monitoring', 'bms-energy', 'bms-protocols'],
+    'bms-energy':                  ['bms-cost', 'bms-monitoring', 'bms-protocols'],
+    'bms-monitoring':              ['bms-cost', 'bms-energy', 'bms-protocols'],
+    'bms-protocols':               ['bms-cost', 'bms-monitoring', 'bms-energy'],
+    'it-consulting-signs':         ['software-erp-vs-crm', 'network-slow', 'software-ready-vs-custom'],
+    'network-cable':               ['network-cabling-cost', 'network-checklist', 'network-router-switch-firewall'],
+    'network-cabling-cost':        ['network-cable', 'network-checklist', 'network-router-switch-firewall'],
+    'network-checklist':           ['network-cable', 'network-cabling-cost', 'network-router-switch-firewall'],
+    'network-router-switch-firewall': ['network-cable', 'network-cabling-cost', 'network-slow'],
+    'network-slow':                ['network-router-switch-firewall', 'network-cable', 'network-checklist'],
+    'smart-home-cost':             ['smart-home-wired', 'smart-home-scenarios', 'smart-home-privacy'],
+    'smart-home-privacy':          ['smart-home-scenarios', 'smart-home-wired', 'smart-home-cost'],
+    'smart-home-scenarios':        ['smart-home-wired', 'smart-home-cost', 'smart-home-privacy'],
+    'smart-home-wired':            ['smart-home-cost', 'smart-home-scenarios', 'smart-home-privacy'],
+    'software-api':                ['software-erp-vs-crm', 'software-ready-vs-custom', 'software-security'],
+    'software-erp-vs-crm':         ['software-api', 'software-ready-vs-custom', 'software-mvp'],
+    'software-mvp':                ['software-ready-vs-custom', 'software-api', 'software-security'],
+    'software-ready-vs-custom':    ['software-mvp', 'software-erp-vs-crm', 'software-api'],
+    'software-security':           ['software-api', 'software-mvp', 'software-ready-vs-custom']
+  };
+
+  var list = REL[slug];
+  if (!list) return;
+
+  var prose = document.querySelector('.prose');
+  if (!prose) return;
+
+  /* اگر قبلاً تزریق شده، دوباره نکن */
+  if (prose.querySelector('.related-posts')) return;
+
+  var html = '<div class="related-posts">' +
+    '<h2>مقالات مرتبط</h2>' +
+    '<div class="knowledge-grid">';
+
+  list.forEach(function (r) {
+    var info = DB[r];
+    if (!info) return;
+    html += '<article class="knowledge-card">' +
+      '<span class="knowledge-tag">' + info.tag + '</span>' +
+      '<h3><a href="' + r + '.html" style="color:inherit">' + info.title + '</a></h3>' +
+      '<p>' + info.desc + '</p>' +
+      '<a class="card-link" href="' + r + '.html">ادامه‌ی مطلب ←</a>' +
+      '</article>';
+  });
+
+  html += '</div></div>';
+
+  /* قبل از CTA بگذار، اگر نبود انتهای .prose */
+  var cta = prose.querySelector('.cta-band');
+  if (cta && cta.parentNode === prose) {
+    cta.insertAdjacentHTML('beforebegin', html);
+  } else {
+    prose.insertAdjacentHTML('beforeend', html);
+  }
+})();
+
+
+/* ============================================
+   Blog search — live filter on blog/index.html
+   ============================================ */
+(function initBlogSearch() {
+  'use strict';
+
+  var input = document.getElementById('blogSearch');
+  if (!input) return;
+
+  var grid = document.querySelector('.knowledge-grid');
+  if (!grid) return;
+
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.knowledge-card'));
+  if (!cards.length) return;
+
+  var counter = document.getElementById('blogCount');
+  var empty = document.getElementById('blogEmpty');
+  var faDigits = '۰۱۲۳۴۵۶۷۸۹';
+
+  function toFa(n) {
+    return String(n).replace(/\d/g, function (d) { return faDigits[d]; });
+  }
+
+  function filter() {
+    var q = input.value.trim().toLowerCase();
+    var shown = 0;
+
+    cards.forEach(function (card) {
+      var text = (card.textContent || '').toLowerCase();
+      var match = !q || text.indexOf(q) !== -1;
+      card.style.display = match ? '' : 'none';
+      if (match) shown++;
+    });
+
+    if (counter) {
+      counter.textContent = q
+        ? toFa(shown) + ' از ' + toFa(cards.length)
+        : toFa(cards.length) + ' مقاله';
+    }
+    if (empty) empty.hidden = shown > 0;
+  }
+
+  input.addEventListener('input', filter);
+  filter();
+})();
