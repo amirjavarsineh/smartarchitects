@@ -386,8 +386,11 @@
   var stage = document.querySelector('.demo-stage');
   if (!bld || !stage) return;
 
+  /* --- FIX: reduced بود در اسکوپ IIFE اول تعریف شده بود و اینجا ReferenceError می‌داد --- */
   var root = document.documentElement;
   var lang = root.lang === 'en' ? 'en' : 'fa';
+  var motionQuery = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+  var reduced = !!(motionQuery && motionQuery.matches);
   var faDigits = '۰۱۲۳۴۵۶۷۸۹';
   function fmt(n, dec) {
     var s = (dec !== undefined ? Number(n).toFixed(dec) : String(n));
@@ -396,7 +399,7 @@
 
   /* -------- Element refs -------- */
   var floorInfo   = stage.querySelector('.floor-info');
-  var alertPanel  = document.getElementById('alertPanel');   /* FIXED: outside stage */
+  var alertPanel  = document.getElementById('alertPanel');
   var chartCanvas = document.getElementById('bmsChart');
   var powerEl     = document.getElementById('powerValue');
   var statPeople  = document.getElementById('statPeople');

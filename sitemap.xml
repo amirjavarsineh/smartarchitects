@@ -5,6 +5,10 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://smartarchitects.ir/privacy.html</loc>
+    <priority>0.3</priority>
+  </url>
+  <url>
     <loc>https://smartarchitects.ir/pages/network.html</loc>
     <priority>0.8</priority>
   </url>
@@ -19,5 +23,85 @@
   <url>
     <loc>https://smartarchitects.ir/pages/smart-home.html</loc>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://smartarchitects.ir/blog/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://smartarchitects.ir/blog/bms-cost.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://smartarchitects.ir/blog/bms-energy.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://smartarchitects.ir/blog/bms-monitoring.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://smartarchitects.ir/blog/bms-protocols.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://smartarchitects.ir/blog/it-consulting-signs.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://smartarchitects.ir/blog/network-cable.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://smartarchitects.ir/blog/network-cabling-cost.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://smartarchitects.ir/blog/network-checklist.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://smartarchitects.ir/blog/network-router-switch-firewall.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://smartarchitects.ir/blog/network-slow.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://smartarchitects.ir/blog/smart-home-cost.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://smartarchitects.ir/blog/smart-home-privacy.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://smartarchitects.ir/blog/smart-home-scenarios.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://smartarchitects.ir/blog/smart-home-wired.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://smartarchitects.ir/blog/software-api.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://smartarchitects.ir/blog/software-erp-vs-crm.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://smartarchitects.ir/blog/software-mvp.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://smartarchitects.ir/blog/software-ready-vs-custom.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://smartarchitects.ir/blog/software-security.html</loc>
+    <priority>0.7</priority>
   </url>
 </urlset>
