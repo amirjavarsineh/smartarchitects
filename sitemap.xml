@@ -184,4 +184,24 @@
     <loc>https://smartarchitects.ir/faq.html</loc>
     <priority>0.9</priority>
   </url>
+    <url>
+    <loc>https://smartarchitects.ir/glossary/</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://smartarchitects.ir/glossary/bacnet.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://smartarchitects.ir/glossary/vlan.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://smartarchitects.ir/glossary/zigbee.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://smartarchitects.ir/glossary/erp.html</loc>
+    <priority>0.7</priority>
+  </url>
 </urlset>

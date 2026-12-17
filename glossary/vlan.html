@@ -1,0 +1,144 @@
+<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VLAN چیست؟ | دانشنامه‌ی فنی | معماران هوشمند فردا</title>
+<meta name="description" content="VLAN (Virtual Local Area Network) تفکیک منطقی شبکه به بخش‌های مجزا است. تعریف، کاربرد، مزایا و نمونه‌های عملی در شبکه‌ی سازمانی.">
+<link rel="canonical" href="https://smartarchitects.ir/glossary/vlan.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="VLAN چیست؟">
+<meta property="og:description" content="تفکیک منطقی شبکه به بخش‌های مجزا — برای امنیت، کاهش ترافیک و مدیریت بهتر.">
+<meta property="og:url" content="https://smartarchitects.ir/glossary/vlan.html">
+<meta property="og:image" content="https://smartarchitects.ir/assets/img/og-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script>(function(){try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t}catch(e){}})()</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700;800;900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700;800;900&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="icon" type="image/png" sizes="96x96" href="../assets/img/favicon-96x96.png">
+<link rel="shortcut icon" href="../assets/img/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/img/apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "DefinedTerm",
+      "name": "VLAN",
+      "alternateName": "Virtual Local Area Network",
+      "description": "VLAN یک شبکه‌ی محلی مجازی است که به کمک آن می‌توان دستگاه‌های یک شبکه‌ی فیزیکی را به چند شبکه‌ی منطقی مجزا تقسیم کرد. این تفکیک برای امنیت، کاهش ترافیک broadcast و مدیریت ساده‌تر استفاده می‌شود.",
+      "inDefinedTermSet": {
+        "@type": "DefinedTermSet",
+        "name": "دانشنامه‌ی فنی معماران هوشمند فردا",
+        "url": "https://smartarchitects.ir/glossary/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type":"ListItem","position":1,"name":"خانه","item":"https://smartarchitects.ir/"},
+        {"@type":"ListItem","position":2,"name":"دانشنامه‌ی فنی","item":"https://smartarchitects.ir/glossary/"},
+        {"@type":"ListItem","position":3,"name":"VLAN","item":"https://smartarchitects.ir/glossary/vlan.html"}
+      ]
+    }
+  ]
+}
+</script>
+</head><body>
+
+<a class="skip" href="#main-content">رفتن به محتوای اصلی</a>
+
+<header class="solid"><div class="container nav">
+<a class="logo" href="../index.html" aria-label="معماران هوشمند فردا - صفحه اصلی"><img class="logo-img" src="../assets/img/logo.png" alt="" width="56" height="56"><span>معماران هوشمند فردا</span></a>
+<ul class="menu" id="menu"><li><a href="../index.html">خانه</a></li><li><a href="../pages/network.html">شبکه و زیرساخت</a></li><li><a href="../pages/software.html">توسعه نرم‌افزار</a></li><li><a href="../pages/bms.html">مدیریت هوشمند ساختمان (BMS)</a></li><li><a href="../pages/smart-home.html">خانه هوشمند</a></li><li><a href="../blog/index.html">مقالات</a></li></ul>
+<div class="nav-tools"><button class="tool-btn theme-toggle" type="button" aria-label="تغییر تم" aria-pressed="false"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 1111 3a7 7 0 0010 10z"/></svg></button>
+<a href="../index.html?service=network#contact" class="btn btn-primary nav-cta">مشاوره رایگان</a><button class="burger" id="burger" type="button" aria-label="باز کردن منو" aria-controls="menu" aria-expanded="false">☰</button></div>
+</div></header>
+
+<main id="main-content">
+
+<section class="page-hero"><canvas class="net-map" aria-hidden="true"></canvas><div class="container" style="position:relative">
+<ol class="crumbs"><li><a href="../index.html">خانه</a></li><li><a href="index.html">دانشنامه</a></li><li>VLAN</li></ol>
+<h1>VLAN <span>چیست؟</span></h1>
+<p>تفکیک منطقی شبکه به بخش‌های مجزا — برای امنیت، کاهش ترافیک و مدیریت بهتر.</p>
+</div></section>
+
+<section><div class="container">
+<article class="prose reveal" style="max-width:820px;margin:0 auto">
+
+<p><strong>VLAN</strong> (مخفف Virtual Local Area Network — شبکه‌ی محلی مجازی) یک روش برای تقسیم یک شبکه‌ی فیزیکی به چند شبکه‌ی منطقی مجزاست. یعنی می‌توانید با یک سوییچ فیزیکی، چند شبکه‌ی مستقل داشته باشید که با هم ارتباط مستقیم ندارند.</p>
+
+<h2>چرا VLAN مهم است؟</h2>
+<p>بدون VLAN، همه‌ی دستگاه‌های یک شبکه در یک بخش مشترک‌اند: کامپیوتر کارمندان، دوربین‌ها، تلفن‌های VoIP، دستگاه‌های IoT و مهمان‌ها. این یعنی:</p>
+<ul>
+<li>یک دستگاه آلوده می‌تواند بقیه را تهدید کند</li>
+<li>ترافیک broadcast همه‌جا پخش می‌شود و کارایی را کم می‌کند</li>
+<li>هر کسی به هر چیزی دسترسی دارد</li>
+</ul>
+<p>VLAN این‌ها را حل می‌کند.</p>
+
+<h2>VLAN کجا استفاده می‌شود؟</h2>
+<ul class="checklist">
+<li><strong>تفکیک مهمان:</strong> مهمان‌ها فقط به اینترنت دسترسی دارند، نه به شبکه‌ی داخلی</li>
+<li><strong>تفکیک IoT:</strong> دوربین‌ها و دستگاه‌های هوشمند از شبکه‌ی کاربران جدا می‌شوند</li>
+<li><strong>تفکیک تلفن VoIP:</strong> ترافیک تلفن اولویت می‌گیرد و از شبکه‌ی داده جدا می‌شود</li>
+<li><strong>تفکیک سرورها:</strong> سرورهای حیاتی از دسترسی مستقیم کاربران محافظت می‌شوند</li>
+<li><strong>تفکیک بخش‌ها:</strong> مثلاً در بیمارستان، شبکه‌ی درمانی از اداری جدا می‌شود</li>
+</ul>
+
+<h2>VLAN چه مزایایی دارد؟</h2>
+<ul class="checklist">
+<li><strong>امنیت:</strong> دستگاه‌های یک VLAN نمی‌توانند مستقیماً به VLAN دیگر دسترسی داشته باشند</li>
+<li><strong>کاهش ترافیک:</strong> ترافیک broadcast در هر VLAN محدود می‌شود</li>
+<li><strong>مدیریت ساده‌تر:</strong> می‌توان سیاست‌های متفاوت برای هر بخش تعریف کرد</li>
+<li><strong>انعطاف:</strong> VLAN به موقعیت فیزیکی دستگاه وابسته نیست — یک دستگاه هر جای شبکه که باشد، در VLAN خودش می‌ماند</li>
+</ul>
+
+<h2>نمونه‌ی عملی در یک سازمان</h2>
+<p>یک دفتر اداری ۵۰ نفره معمولاً این VLANها را دارد:</p>
+<ul>
+<li><strong>VLAN 10 — کارمندان:</strong> کامپیوترها و چاپگرها</li>
+<li><strong>VLAN 20 — تلفن VoIP:</strong> با اولویت ترافیک</li>
+<li><strong>VLAN 30 — مهمان:</strong> فقط اینترنت، بدون دسترسی داخلی</li>
+<li><strong>VLAN 40 — دوربین‌ها:</strong> ایزوله از شبکه‌ی کاربران</li>
+<li><strong>VLAN 50 — سرورها:</strong> دسترسی محدود به کاربران مجاز</li>
+</ul>
+
+<h2>استاندارد VLAN</h2>
+<p>VLAN در استاندارد <strong>IEEE 802.1Q</strong> تعریف شده است. در این استاندارد، هر فریم شبکه با یک برچسب (Tag) شامل شماره‌ی VLAN مشخص می‌شود تا سوییچ بداند فریم به کدام شبکه تعلق دارد.</p>
+
+<h2>مطالب مرتبط</h2>
+<ul>
+<li><a href="../blog/network-vlan.html">VLAN چه مشکلی را حل می‌کند؟</a></li>
+<li><a href="../pages/network.html">طراحی و اجرای شبکه و زیرساخت</a></li>
+<li><a href="../pages/network-hospital.html">شبکه برای بیمارستان</a></li>
+</ul>
+
+<div class="cta-band" style="margin-top:50px">
+<div>
+<h2>پروژه‌ی شبکه در ذهن دارید؟</h2>
+<p>کارشناسان ما رایگان نیاز پروژه شما را بررسی می‌کنند.</p>
+</div>
+<a class="btn" href="../index.html?service=network#contact">مشاوره رایگان</a>
+</div>
+
+</article>
+</div></section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot">
+      <div class="foot-brand"><a class="footer-brand" href="../index.html"><img src="../assets/img/logo.png" alt="" class="foot-logo" width="64" height="64"><strong>معماران هوشمند فردا</strong></a><p>راه‌حل‌های یکپارچه فناوری اطلاعات، شبکه، نرم‌افزار و سیستم‌های هوشمند ساختمان؛ از طراحی تا اجرا و پشتیبانی.</p></div>
+      <div><h4>خدمات</h4><ul><li><a href="../pages/network.html">شبکه و زیرساخت</a></li><li><a href="../pages/software.html">توسعه نرم‌افزار</a></li><li><a href="../pages/bms.html">مدیریت هوشمند ساختمان</a></li><li><a href="../pages/smart-home.html">خانه هوشمند</a></li></ul></div>
+      <div><h4>دسترسی سریع</h4><ul><li><a href="../about.html">درباره ما</a></li><li><a href="../faq.html">پرسش‌های متداول</a></li><li><a href="../glossary/">دانشنامه‌ی فنی</a></li><li><a href="index.html">دانشنامه‌ی فنی</a></li><li><a href="../index.html#contact">تماس و مشاوره</a></li></ul></div>
+      <div><h4>شروع همکاری</h4><p>برای بررسی نیازها و انتخاب راهکار مناسب، درخواست مشاوره ارسال کنید.</p><a class="btn btn-primary footer-cta" href="../index.html#contact">درخواست مشاوره</a></div>
+    </div>
+    <div class="copy">© <span id="yr"></span> معماران هوشمند فردا. تمامی حقوق محفوظ است. — <a href="../privacy.html" style="color:#94a3b8">حریم خصوصی</a></div>
+  </div>
+</footer>
+
+<button class="to-top" aria-label="بازگشت به بالا">↑</button>
+<script src="../assets/js/main.js" defer></script>
+</body></html>
