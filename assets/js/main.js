@@ -1161,3 +1161,55 @@
   s.textContent = JSON.stringify(data);
   document.head.appendChild(s);
 })();
+
+
+
+
+/* ============================================
+   FAQ Search — live filter on faq.html
+   ============================================ */
+(function initFaqSearch() {
+  'use strict';
+
+  var input = document.getElementById('faqSearch');
+  if (!input) return;
+
+  var items = Array.prototype.slice.call(document.querySelectorAll('.faq-cat .faq details'));
+  if (!items.length) return;
+
+  var cats = Array.prototype.slice.call(document.querySelectorAll('.faq-cat'));
+  var countEl = document.getElementById('faqCount');
+  var emptyEl = document.getElementById('faqEmpty');
+  var faDigits = '۰۱۲۳۴۵۶۷۸۹';
+
+  function toFa(n) {
+    return String(n).replace(/\d/g, function (d) { return faDigits[d]; });
+  }
+
+  function filter() {
+    var q = input.value.trim().toLowerCase();
+    var shown = 0;
+
+    items.forEach(function (d) {
+      var text = (d.textContent || '').toLowerCase();
+      var match = !q || text.indexOf(q) !== -1;
+      d.hidden = !match;
+      if (match) shown++;
+    });
+
+    cats.forEach(function (cat) {
+      var visible = cat.querySelectorAll('.faq details:not([hidden])');
+      cat.hidden = visible.length === 0;
+    });
+
+    if (countEl) {
+      countEl.textContent = q
+        ? toFa(shown) + ' از ' + toFa(items.length)
+        : toFa(items.length) + ' سؤال';
+    }
+    if (emptyEl) emptyEl.hidden = shown > 0;
+  }
+
+  input.addEventListener('input', filter);
+  filter();
+})();
