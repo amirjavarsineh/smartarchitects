@@ -1,0 +1,143 @@
+<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>API چیست؟ | دانشنامه‌ی فنی | معماران هوشمند فردا</title>
+<meta name="description" content="API (Application Programming Interface) یک رابط است که برنامه‌ها می‌توانند از طریق آن با یکدیگر ارتباط برقرار کنند. تعریف، انواع، کاربرد در یکپارچه‌سازی سیستم‌ها.">
+<link rel="canonical" href="https://smartarchitects.ir/glossary/api.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="API چیست؟">
+<meta property="og:description" content="رابط برنامه‌نویسی — امکان ارتباط بین برنامه‌ها.">
+<meta property="og:url" content="https://smartarchitects.ir/glossary/api.html">
+<meta property="og:image" content="https://smartarchitects.ir/assets/img/og-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script>(function(){try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t}catch(e){}})()</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700;800;900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700;800;900&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="icon" type="image/png" sizes="96x96" href="../assets/img/favicon-96x96.png">
+<link rel="shortcut icon" href="../assets/img/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/img/apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "DefinedTerm",
+      "name": "API",
+      "alternateName": "Application Programming Interface",
+      "description": "API یک رابط برنامه‌نویسی است که به دو برنامه اجازه می‌دهد بدون دسترسی به کد داخلی یکدیگر، با هم ارتباط برقرار کنند. API معمولاً بر اساس درخواست و پاسخ کار می‌کند: برنامه‌ی الف درخواست می‌فرستد، برنامه‌ی ب پاسخ می‌دهد.",
+      "inDefinedTermSet": {
+        "@type": "DefinedTermSet",
+        "name": "دانشنامه‌ی فنی معماران هوشمند فردا",
+        "url": "https://smartarchitects.ir/glossary/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type":"ListItem","position":1,"name":"خانه","item":"https://smartarchitects.ir/"},
+        {"@type":"ListItem","position":2,"name":"دانشنامه‌ی فنی","item":"https://smartarchitects.ir/glossary/"},
+        {"@type":"ListItem","position":3,"name":"API","item":"https://smartarchitects.ir/glossary/api.html"}
+      ]
+    }
+  ]
+}
+</script>
+</head><body>
+
+<a class="skip" href="#main-content">رفتن به محتوای اصلی</a>
+
+<header class="solid"><div class="container nav">
+<a class="logo" href="../index.html" aria-label="معماران هوشمند فردا - صفحه اصلی"><img class="logo-img" src="../assets/img/logo.png" alt="" width="56" height="56"><span>معماران هوشمند فردا</span></a>
+<ul class="menu" id="menu"><li><a href="../index.html">خانه</a></li><li><a href="../pages/network.html">شبکه و زیرساخت</a></li><li><a href="../pages/software.html">توسعه نرم‌افزار</a></li><li><a href="../pages/bms.html">مدیریت هوشمند ساختمان (BMS)</a></li><li><a href="../pages/smart-home.html">خانه هوشمند</a></li><li><a href="../blog/index.html">مقالات</a></li></ul>
+<div class="nav-tools"><button class="tool-btn theme-toggle" type="button" aria-label="تغییر تم" aria-pressed="false"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 1111 3a7 7 0 0010 10z"/></svg></button>
+<a href="../index.html?service=software#contact" class="btn btn-primary nav-cta">مشاوره رایگان</a><button class="burger" id="burger" type="button" aria-label="باز کردن منو" aria-controls="menu" aria-expanded="false">☰</button></div>
+</div></header>
+
+<main id="main-content">
+
+<section class="page-hero"><canvas class="net-map" aria-hidden="true"></canvas><div class="container" style="position:relative">
+<ol class="crumbs"><li><a href="../index.html">خانه</a></li><li><a href="index.html">دانشنامه</a></li><li>API</li></ol>
+<h1>API <span>چیست؟</span></h1>
+<p>رابط برنامه‌نویسی — امکان ارتباط بین برنامه‌ها.</p>
+</div></section>
+
+<section><div class="container">
+<article class="prose reveal" style="max-width:820px;margin:0 auto">
+
+<p><strong>API</strong> (مخفف Application Programming Interface — رابط برنامه‌نویسی) یک رابط است که به دو برنامه اجازه می‌دهد بدون دسترسی به کد داخلی یکدیگر، با هم ارتباط برقرار کنند.</p>
+
+<h2>API چطور کار می‌کند؟</h2>
+<p>API معمولاً بر اساس درخواست و پاسخ کار می‌کند:</p>
+<ul>
+<li>برنامه‌ی الف (مثلاً سامانه‌ی فروش) یک درخواست به برنامه‌ی ب (مثلاً سامانه‌ی حسابداری) می‌فرستد</li>
+<li>برنامه‌ی ب درخواست را پردازش می‌کند و پاسخ را برمی‌گرداند</li>
+</ul>
+<p>مثال: سامانه‌ی فروش می‌تواند از طریق API، فاکتور جدید را به سامانه‌ی حسابداری ارسال کند — بدون اینکه کاربری وارد اطلاعات کند.</p>
+
+<h2>انواع رایج API</h2>
+<ul class="checklist">
+<li><strong>REST API:</strong> رایج‌ترین نوع در وب — ساده و مستندات گسترده</li>
+<li><strong>SOAP API:</strong> قدیمی‌تر و سنگین‌تر، رایج در سیستم‌های بانکی و دولتی</li>
+<li><strong>GraphQL:</strong> رویکرد جدیدتر — کلاینت دقیقاً همان داده‌ای را درخواست می‌کند که نیاز دارد</li>
+<li><strong>Webhook:</strong> برعکس API معمولی — سامانه‌ی مقابل، هربار که رویدادی رخ داد، به شما اطلاع می‌دهد</li>
+</ul>
+
+<h2>چرا API مهم است؟</h2>
+<p>در بیشتر سازمان‌ها، سامانه‌های مختلفی (حسابداری، CRM، انبار، منابع انسانی و...) در کنار هم کار می‌کنند. اگر این سامانه‌ها به هم وصل نشوند، داده‌ها در جزیره‌های جداگانه باقی می‌مانند و کاربران مجبور می‌شوند هر اطلاعات را چند بار وارد کنند. API این مشکل را حل می‌کند.</p>
+
+<h2>مزایای یکپارچه‌سازی با API</h2>
+<ul class="checklist">
+<li>حذف ورود دستی داده و کاهش خطا</li>
+<li>دسترسی به اطلاعات به‌روز در همه‌ی سامانه‌ها</li>
+<li>کاهش زمان پردازش فرایندهای سازمانی</li>
+<li>امکان گزارش‌گیری یکپارچه و تصمیم‌گیری سریع‌تر</li>
+<li>افزایش رضایت کاربران و کاهش بار پشتیبانی</li>
+</ul>
+
+<h2>نکات مهم در طراحی API</h2>
+<ul class="checklist">
+<li><strong>مالکیت داده:</strong> مشخص کنید کدام سامانه «منبع اصلی» هر داده است</li>
+<li><strong>احراز هویت:</strong> API Key، OAuth 2.0، JWT</li>
+<li><strong>محدودیت نرخ (Rate Limit):</strong> تعداد درخواست در ثانیه را در معماری لحاظ کنید</li>
+<li><strong>مدیریت خطا:</strong> Retry، ثبت خطا، اطلاع‌رسانی</li>
+<li><strong>نسخه‌بندی:</strong> `/api/v1/` و `/api/v2/` — برای تغییرات آینده</li>
+<li><strong>مستندسازی:</strong> بدون مستندات، API قابل استفاده نیست</li>
+</ul>
+
+<h2>مطالب مرتبط</h2>
+<ul>
+<li><a href="../blog/software-api.html">API و یکپارچه‌سازی سیستم‌ها</a></li>
+<li><a href="../pages/software.html">توسعه نرم‌افزار سفارشی</a></li>
+<li><a href="erp.html">ERP چیست؟</a></li>
+<li><a href="crm.html">CRM چیست؟</a></li>
+</ul>
+
+<div class="cta-band" style="margin-top:50px">
+<div>
+<h2>پروژه‌ی نرم‌افزاری در ذهن دارید؟</h2>
+<p>کارشناسان ما رایگان نیاز پروژه شما را بررسی می‌کنند.</p>
+</div>
+<a class="btn" href="../index.html?service=software#contact">مشاوره رایگان</a>
+</div>
+
+</article>
+</div></section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot">
+      <div class="foot-brand"><a class="footer-brand" href="../index.html"><img src="../assets/img/logo.png" alt="" class="foot-logo" width="64" height="64"><strong>معماران هوشمند فردا</strong></a><p>راه‌حل‌های یکپارچه فناوری اطلاعات، شبکه، نرم‌افزار و سیستم‌های هوشمند ساختمان؛ از طراحی تا اجرا و پشتیبانی.</p></div>
+      <div><h4>خدمات</h4><ul><li><a href="../pages/network.html">شبکه و زیرساخت</a></li><li><a href="../pages/software.html">توسعه نرم‌افزار</a></li><li><a href="../pages/bms.html">مدیریت هوشمند ساختمان</a></li><li><a href="../pages/smart-home.html">خانه هوشمند</a></li></ul></div>
+      <div><h4>دسترسی سریع</h4><ul><li><a href="../about.html">درباره ما</a></li><li><a href="../faq.html">پرسش‌های متداول</a></li><li><a href="index.html">دانشنامه‌ی فنی</a></li><li><a href="../index.html#contact">تماس و مشاوره</a></li></ul></div>
+      <div><h4>شروع همکاری</h4><p>برای بررسی نیازها و انتخاب راهکار مناسب، درخواست مشاوره ارسال کنید.</p><a class="btn btn-primary footer-cta" href="../index.html#contact">درخواست مشاوره</a></div>
+    </div>
+    <div class="copy">© <span id="yr"></span> معماران هوشمند فردا. تمامی حقوق محفوظ است. — <a href="../privacy.html" style="color:#94a3b8">حریم خصوصی</a></div>
+  </div>
+</footer>
+
+<button class="to-top" aria-label="بازگشت به بالا">↑</button>
+<script src="../assets/js/main.js" defer></script>
+</body></html>

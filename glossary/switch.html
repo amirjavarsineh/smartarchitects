@@ -1,0 +1,148 @@
+<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>سوییچ (Switch) چیست؟ | دانشنامه‌ی فنی | معماران هوشمند فردا</title>
+<meta name="description" content="سوییچ (Switch) یک دستگاه لایه ۲ است که دستگاه‌های داخل یک شبکه‌ی محلی را به هم متصل می‌کند. تعریف، انواع (Unmanaged، Managed، Layer 3)، PoE و کاربرد.">
+<link rel="canonical" href="https://smartarchitects.ir/glossary/switch.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="سوییچ (Switch) چیست؟">
+<meta property="og:description" content="اتصال دستگاه‌ها در یک شبکه‌ی محلی — از Unmanaged تا Layer 3.">
+<meta property="og:url" content="https://smartarchitects.ir/glossary/switch.html">
+<meta property="og:image" content="https://smartarchitects.ir/assets/img/og-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script>(function(){try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t}catch(e){}})()</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700;800;900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700;800;900&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="icon" type="image/png" sizes="96x96" href="../assets/img/favicon-96x96.png">
+<link rel="shortcut icon" href="../assets/img/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/img/apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "DefinedTerm",
+      "name": "سوییچ",
+      "alternateName": "Switch",
+      "description": "سوییچ یک دستگاه لایه ۲ (و در برخی مدل‌ها لایه ۳) است که دستگاه‌های داخل یک شبکه‌ی محلی را به هم متصل می‌کند. سوییچ داده را فقط به مقصد مورد نظر می‌فرستد (نه همه‌ی پورت‌ها) و از VLAN، QoS و PoE پشتیبانی می‌کند.",
+      "inDefinedTermSet": {
+        "@type": "DefinedTermSet",
+        "name": "دانشنامه‌ی فنی معماران هوشمند فردا",
+        "url": "https://smartarchitects.ir/glossary/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type":"ListItem","position":1,"name":"خانه","item":"https://smartarchitects.ir/"},
+        {"@type":"ListItem","position":2,"name":"دانشنامه‌ی فنی","item":"https://smartarchitects.ir/glossary/"},
+        {"@type":"ListItem","position":3,"name":"سوییچ","item":"https://smartarchitects.ir/glossary/switch.html"}
+      ]
+    }
+  ]
+}
+</script>
+</head><body>
+
+<a class="skip" href="#main-content">رفتن به محتوای اصلی</a>
+
+<header class="solid"><div class="container nav">
+<a class="logo" href="../index.html" aria-label="معماران هوشمند فردا - صفحه اصلی"><img class="logo-img" src="../assets/img/logo.png" alt="" width="56" height="56"><span>معماران هوشمند فردا</span></a>
+<ul class="menu" id="menu"><li><a href="../index.html">خانه</a></li><li><a href="../pages/network.html">شبکه و زیرساخت</a></li><li><a href="../pages/software.html">توسعه نرم‌افزار</a></li><li><a href="../pages/bms.html">مدیریت هوشمند ساختمان (BMS)</a></li><li><a href="../pages/smart-home.html">خانه هوشمند</a></li><li><a href="../blog/index.html">مقالات</a></li></ul>
+<div class="nav-tools"><button class="tool-btn theme-toggle" type="button" aria-label="تغییر تم" aria-pressed="false"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 1111 3a7 7 0 0010 10z"/></svg></button>
+<a href="../index.html?service=network#contact" class="btn btn-primary nav-cta">مشاوره رایگان</a><button class="burger" id="burger" type="button" aria-label="باز کردن منو" aria-controls="menu" aria-expanded="false">☰</button></div>
+</div></header>
+
+<main id="main-content">
+
+<section class="page-hero"><canvas class="net-map" aria-hidden="true"></canvas><div class="container" style="position:relative">
+<ol class="crumbs"><li><a href="../index.html">خانه</a></li><li><a href="index.html">دانشنامه</a></li><li>سوییچ</li></ol>
+<h1>سوییچ <span>(Switch)</span> چیست؟</h1>
+<p>اتصال دستگاه‌ها در یک شبکه‌ی محلی — از Unmanaged تا Layer 3.</p>
+</div></section>
+
+<section><div class="container">
+<article class="prose reveal" style="max-width:820px;margin:0 auto">
+
+<p><strong>سوییچ</strong> (Switch) یک دستگاه لایه ۲ (و در برخی مدل‌ها لایه ۳) است که دستگاه‌های داخل یک شبکه‌ی محلی را به هم متصل می‌کند. کار اصلی سوییچ، هدایت داده بین دستگاه‌های داخلی است.</p>
+
+<h2>سوییچ چه وظایفی دارد؟</h2>
+<ul class="checklist">
+<li>اتصال دستگاه‌ها در یک شبکه‌ی محلی</li>
+<li>یادگیری آدرس MAC دستگاه‌ها</li>
+<li>ارسال داده فقط به مقصد مورد نظر (نه همه‌ی پورت‌ها)</li>
+<li>پشتیبانی از VLAN</li>
+<li>پشتیبانی از PoE (تغذیه‌ی دوربین و اکسس‌پوینت با کابل شبکه)</li>
+<li>مدیریت ترافیک با QoS</li>
+</ul>
+
+<h2>انواع سوییچ</h2>
+<ul class="checklist">
+<li><strong>Unmanaged:</strong> بدون تنظیمات، Plug and Play، برای شبکه‌های کوچک</li>
+<li><strong>Managed:</strong> قابل تنظیم، پشتیبانی از VLAN و QoS، برای سازمان‌ها</li>
+<li><strong>Layer 3 Switch:</strong> ترکیب سوییچ و روتر، برای شبکه‌های بزرگ</li>
+</ul>
+
+<h2>سوییچ با روتر و فایروال چه تفاوتی دارد؟</h2>
+<ul>
+<li><strong>سوییچ:</strong> ارتباط داخلی بین دستگاه‌های یک شبکه</li>
+<li><strong>روتر:</strong> مسیریابی بین شبکه‌های مختلف</li>
+<li><strong>فایروال:</strong> کنترل امنیتی ترافیک بین شبکه‌ها</li>
+</ul>
+<p>هر سه در جای خودشان ضروری هستند. در دفاتر کوچک، اغلب یک دستگاه ترکیبی (All-in-One) هر سه را انجام می‌دهد.</p>
+
+<h2>نکات مهم در انتخاب سوییچ</h2>
+<ul class="checklist">
+<li>تعداد پورت‌ها و سرعت (Gigabit / 10G)</li>
+<li>پشتیبانی از PoE (اگر دوربین یا اکسس‌پوینت دارید)</li>
+<li>مدیریت‌پذیری (Managed یا Unmanaged)</li>
+<li>پشتیبانی از VLAN (برای تفکیک شبکه)</li>
+<li>بودجه‌ی توان (اگر PoE دارید)</li>
+<li>پشتیبانی محلی و گارانتی</li>
+</ul>
+
+<h2>سوییچ در شبکه‌ی سازمانی</h2>
+<p>در یک شبکه‌ی سازمانی معمولی، سوییچ‌ها در سه لایه استفاده می‌شوند:</p>
+<ul>
+<li><strong>Access:</strong> سوییچ‌های متصل به کاربران نهایی (کامپیوترها، تلفن‌ها، دوربین‌ها)</li>
+<li><strong>Distribution:</strong> سوییچ‌های میانی که Access را به Core وصل می‌کنند</li>
+<li><strong>Core:</strong> سوییچ‌های مرکزی با سرعت بالا</li>
+</ul>
+
+<h2>مطالب مرتبط</h2>
+<ul>
+<li><a href="router.html">روتر (Router) چیست؟</a></li>
+<li><a href="vlan.html">VLAN چیست؟</a></li>
+<li><a href="poe.html">PoE چیست؟</a></li>
+<li><a href="../blog/network-router-switch-firewall.html">تفاوت روتر، سوییچ و فایروال چیست؟</a></li>
+</ul>
+
+<div class="cta-band" style="margin-top:50px">
+<div>
+<h2>پروژه‌ی شبکه در ذهن دارید؟</h2>
+<p>کارشناسان ما رایگان نیاز پروژه شما را بررسی می‌کنند.</p>
+</div>
+<a class="btn" href="../index.html?service=network#contact">مشاوره رایگان</a>
+</div>
+
+</article>
+</div></section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot">
+      <div class="foot-brand"><a class="footer-brand" href="../index.html"><img src="../assets/img/logo.png" alt="" class="foot-logo" width="64" height="64"><strong>معماران هوشمند فردا</strong></a><p>راه‌حل‌های یکپارچه فناوری اطلاعات، شبکه، نرم‌افزار و سیستم‌های هوشمند ساختمان؛ از طراحی تا اجرا و پشتیبانی.</p></div>
+      <div><h4>خدمات</h4><ul><li><a href="../pages/network.html">شبکه و زیرساخت</a></li><li><a href="../pages/software.html">توسعه نرم‌افزار</a></li><li><a href="../pages/bms.html">مدیریت هوشمند ساختمان</a></li><li><a href="../pages/smart-home.html">خانه هوشمند</a></li></ul></div>
+      <div><h4>دسترسی سریع</h4><ul><li><a href="../about.html">درباره ما</a></li><li><a href="../faq.html">پرسش‌های متداول</a></li><li><a href="index.html">دانشنامه‌ی فنی</a></li><li><a href="../index.html#contact">تماس و مشاوره</a></li></ul></div>
+      <div><h4>شروع همکاری</h4><p>برای بررسی نیازها و انتخاب راهکار مناسب، درخواست مشاوره ارسال کنید.</p><a class="btn btn-primary footer-cta" href="../index.html#contact">درخواست مشاوره</a></div>
+    </div>
+    <div class="copy">© <span id="yr"></span> معماران هوشمند فردا. تمامی حقوق محفوظ است. — <a href="../privacy.html" style="color:#94a3b8">حریم خصوصی</a></div>
+  </div>
+</footer>
+
+<button class="to-top" aria-label="بازگشت به بالا">↑</button>
+<script src="../assets/js/main.js" defer></script>
+</body></html>
